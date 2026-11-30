@@ -377,31 +377,40 @@ export const projectCategories = [
 
 export const experience: Experience[] = [
   {
+    id: "internova",
+    company: "Internova Travel Group",
+    role: "Snowflake Architect",
+    dates: "Oct 2026 - Present",
+    location: "Addis Ababa, Ethiopia",
+    achievements: [
+      "Architecting Snowflake workloads and data pipelines end to end, from ingestion and transformation to secure data sharing, while managing users, roles, and access control, and building the tasks, stored procedures, and infrastructure-as-code deployments that run the platform.",
+    ],
+  },
+  {
     id: "wickedanalytics",
     company: "WickedAnalytics",
-    role: "Machine Learning / Data Engineer",
+    role: "Data/ML Engineer (Snowflake)",
     dates: "Jan 2026 - Present",
     location: "Remote",
     achievements: [
-      "Built and maintained Airflow ingestion pipelines across the company's multi-client retail-analytics platform, loading supplier data into Snowflake through Azure Blob staging, headless xlsx repair, pandas-based transformation, and templated COPY INTO operations.",
-      "Built and refactored dbt models across 11 client deployments, implementing incremental deduplication with natural-key merges and correcting data grain for vendors with one-to-many product hierarchies.",
-      "Replaced the manual demand-planning methodology with an automated Snowflake data layer and an internal web tool for demand planners, surfacing forecast, supply, and inventory data directly through the application and removing the prior Excel-driven method.",
-      "Built the Snowflake-Based ML forecast pipeline producing per-client weekly demand forecasts, with outputs materialized to client-facing Excel workbooks delivered into shared Box folders for downstream demand planners.",
-      ],
+      "Built a Snowflake-based ML forecasting pipeline producing weekly demand forecasts per client, raising forecast accuracy from 81% to 88.6%.",
+      "Replaced an Excel-driven demand-planning process with an automated Snowflake data layer and an internal web tool that puts forecast, supply, and inventory data in front of planners directly.",
+      "Built and refactored dbt models across 11 client deployments, adding incremental deduplication with natural-key merges and fixing data grain for vendors with one-to-many product hierarchies.",
+      "Built and maintained Airflow pipelines loading supplier data into Snowflake through Azure Blob staging, pandas transformations, and templated COPY INTO loads.",
+    ],
   },
   {
     id: "arifpay",
     company: "Arifpay",
-    role: "Data Scientist",
+    role: "Data Scientist / Data Engineer",
     dates: "Jan 2025 - May 2026",
     location: "Addis Ababa, Ethiopia",
     achievements: [
-      "Built and deployed ML models for payment fraud detection on high-volume transactional data with severe class imbalance.",
-      "Designed behavioral and temporal feature pipelines that contributed to a 15% reduction in fraud incidents.",
-      "Developed a merchant credit scoring service in FastAPI, improving lending decision accuracy by ~40%.",
-      "Implemented continuous-learning pipelines with MLflow and Celery; built and maintained Airflow DAGs for ML workflows.",
-      "Built RAG systems on internal documents to support analytics and decision-support workflows.",
-      "Designed Metabase dashboards for executive KPIs (revenue, churn, acquisition, efficiency).",
+      "Built and deployed fraud-detection models on high-volume, severely imbalanced payment data, with behavioral and temporal feature pipelines that contributed to a 15% reduction in fraud incidents.",
+      "Developed a merchant credit-scoring service in FastAPI, improving lending decision accuracy by ~40%.",
+      "Built the pipelines behind the models: continuous-learning workflows with MLflow and Celery, and Airflow DAGs orchestrating data and training jobs.",
+      "Built RAG systems over internal documents to support analytics and decision-making.",
+      "Designed Metabase dashboards tracking executive KPIs: revenue, churn, acquisition, and efficiency.",
     ],
   },
   {
